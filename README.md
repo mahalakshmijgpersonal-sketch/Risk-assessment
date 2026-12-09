@@ -15,7 +15,7 @@ AWS CloudTrail is a monitoring and auditing service that records activities perf
 
 It helps identify:
 
-  1.Who performed an activity.
+  *Who performed an activity.
   2.What operation was performed.
   3.When the activity occurred.
   4.Which AWS service was involved.
