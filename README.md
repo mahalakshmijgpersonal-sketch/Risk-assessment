@@ -28,9 +28,13 @@ CloudTrail Event History provides a view of recent management events for auditin
 ### Step 1: Login to AWS
 
 1.Open the AWS Management Console.
+
 2.Sign in using your AWS account.
+
 3.Search for CloudTrail in the AWS search bar.
+
 4.Select AWS CloudTrail.
+
 5.Open the CloudTrail Dashboard.
 ### AWS CloudTrail Dashboard
 <img width="951" height="485" alt="image" src="https://github.com/user-attachments/assets/4ab3cabb-8238-40c2-8734-22d62b04f606" />
@@ -38,9 +42,13 @@ CloudTrail Event History provides a view of recent management events for auditin
 
 ## Step 2: Open Event History
 1.In the CloudTrail navigation menu, select Event history.
+
 2.View the recent AWS management events.
+
 3.Examine the available event details.
+
 4.Filter the events using the event name CreateBucket.
+
 The Event History page displays:
 
 1.Event Name
@@ -55,8 +63,11 @@ The Event History page displays:
 ## PART B – ANALYZE A CLOUDTRAIL EVENT
 ## Step 3: Select CreateBucket Event
 1.From Event History, select the CreateBucket event.
+
 2.Open the event details.
+
 3.Examine the event information.
+
 4.Identify the user, event source, AWS Region, and operation status.
 ## Step 4: Analyze the CreateBucket Event
 The CreateBucket event indicates that an Amazon S3 bucket creation operation occurred.
@@ -72,9 +83,13 @@ The CreateBucket event indicates that an Amazon S3 bucket creation operation occ
 ## PART C – IDENTIFY ANOTHER CLOUDTRAIL EVENT
 ## Step 5: Select Another Event
 1.Return to CloudTrail → Event History.
+
 2.Select another available event.
+
 3.Open its details.
+
 4.Examine the event information.
+
 The event selected for this experiment is AutomatedDefaultVpcCreation.
 
 This event is associated with Amazon EC2.
