@@ -1,6 +1,6 @@
 # EXPERIMENT 5: AUDITING CLOUD ACTIVITY USING AWS CLOUDTRAIL
-# DEVELOPED BY: ANNIE ANJANA A
-# REGISTER NUMBER: 212224040025
+# DEVELOPED BY: MAHALAKSHMI J
+# REGISTER NUMBER: 212225230162
 ## 1. Objective
 To audit and monitor cloud activity in AWS using AWS CloudTrail by viewing and analyzing recorded AWS events and identifying important audit information such as user identity, event name, event time, AWS service, region, and operation status.
 
@@ -114,7 +114,7 @@ The two CloudTrail events are compared based on their event time, user identity,
 ### RESULT: No error code was reported.
 ## Step 9: Final Audit Table
 <img width="1047" height="292" alt="image" src="https://github.com/user-attachments/assets/c564d371-a817-4560-9a9c-268edcb18652" />
-
+### 6. Meaning of Important CloudTrail Fields
 <img width="821" height="435" alt="image" src="https://github.com/user-attachments/assets/1fb87586-b8ec-48ae-988f-1605456fd8f6" />
 
 ### 7. Results and Observations
