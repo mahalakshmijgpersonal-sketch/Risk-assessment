@@ -134,10 +134,17 @@ The two CloudTrail events are compared based on their event time, user identity,
 
 ### 7. Results and Observations
 1.AWS CloudTrail was accessed successfully through the AWS Management Console.
+
 2.Event History was used to view recorded AWS management events.
+
 3.The CreateBucket event was analyzed to identify an Amazon S3 bucket creation operation.
+
 4.The AutomatedDefaultVpcCreation event was analyzed to identify an Amazon EC2-related activity.
+
 5.Both events were recorded in the ap-south-1 (Mumbai) Region.
+
 6.Both events displayed read-only as false.
+
 7.No error code was reported for either event.
+
 8.The two events were compared using their audit information.
